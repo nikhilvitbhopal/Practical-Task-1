@@ -1,7 +1,5 @@
 # Experiment 01: Exploratory Data Analysis of Student Performance
 
-Educational Data Mining and Learning Analytics — VIT Bhopal University
-
 ## Aim
 Analyze student performance using descriptive statistics, visualizations, Pearson correlation and IQR-based outlier detection. Evaluate a supplementary logistic regression pass/fail classifier using accuracy, precision and recall.
 
